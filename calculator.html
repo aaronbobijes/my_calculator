@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aaron Bobijes Calculator</title>
+  <link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+  <a href="projects.html" class="back-link">← Back to Projects</a>
+  
+  <div class="calculator-wrapper">
+    <div class="creator-header">
+      <img src="image.jpg" alt="Aaron Bobijes" class="profile-picture">
+      <h1>🧮 Aaron's Calculator</h1>
+      <div class="creator-name">AARON BOBIJES</div>
+      <div class="creator-title">Computer Science Student</div>
+    </div>
+    
+    <div class="calculator">
+      <div class="brand-label">AARON BOBIJES EDITION</div>
+      
+      <div class="display">
+        <div class="display-text" id="display">0</div>
+      </div>
+      
+      <div class="buttons">
+        <button class="btn clear" onclick="clearDisplay()">C</button>
+        <button class="btn clear" onclick="deleteLast()">⌫</button>
+        <button class="btn operator" onclick="appendToDisplay('/')">/</button>
+        <button class="btn operator" onclick="appendToDisplay('*')">×</button>
+        
+        <button class="btn" onclick="appendToDisplay('7')">7</button>
+        <button class="btn" onclick="appendToDisplay('8')">8</button>
+        <button class="btn" onclick="appendToDisplay('9')">9</button>
+        <button class="btn operator" onclick="appendToDisplay('-')">-</button>
+        
+        <button class="btn" onclick="appendToDisplay('4')">4</button>
+        <button class="btn" onclick="appendToDisplay('5')">5</button>
+        <button class="btn" onclick="appendToDisplay('6')">6</button>
+        <button class="btn operator" onclick="appendToDisplay('+')">+</button>
+        
+        <button class="btn" onclick="appendToDisplay('1')">1</button>
+        <button class="btn" onclick="appendToDisplay('2')">2</button>
+        <button class="btn" onclick="appendToDisplay('3')">3</button>
+        <button class="btn equals" onclick="calculate()" rowspan="2">=</button>
+        
+        <button class="btn zero" onclick="appendToDisplay('0')">0</button>
+        <button class="btn" onclick="appendToDisplay('.')">.</button>
+      </div>
+    </div>
+    
+    <div class="footer-signature">
+      <p>© 2025 <span class="signature-name">Aaron Bobijes</span> | Camarines Sur Polytechnic Colleges</p>
+    </div>
+  </div>
+
+  <script src="calculator.js"></script>
+</body>
+</html>
